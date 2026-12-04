@@ -1,4 +1,4 @@
-package com.example.orderingapp.ui.theme
+package com.example.orderingapp.presentation.theme
 
 import androidx.compose.material3.Typography
 import androidx.compose.ui.text.TextStyle

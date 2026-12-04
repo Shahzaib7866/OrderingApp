@@ -1,4 +1,4 @@
-package com.example.orderingapp.screens
+package com.example.orderingapp
 
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.layout.Arrangement
@@ -22,9 +22,7 @@ import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.example.orderingapp.R
-import com.example.orderingapp.ui.theme.subtitleColor
-import com.example.orderingapp.ui.theme.titleColor
+import com.example.orderingapp.presentation.theme.subtitleColor
 
 @Preview(showBackground = true)
 @Composable
