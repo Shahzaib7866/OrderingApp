@@ -24,7 +24,9 @@ import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.example.orderingapp.R
+import com.example.orderingapp.model.Product
 import com.example.orderingapp.presentation.common.components.MyBottomNavBar
+import com.example.orderingapp.presentation.common.components.SearchBar
 
 @Preview(showBackground = true, showSystemUi = true)
 @Composable
@@ -38,7 +40,7 @@ fun HomeScreen() {
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .fillMaxHeight(1f / 3f)
+                    .fillMaxHeight(0.8f / 3.2f)
                     .background(
                         brush = Brush.linearGradient(
                             colors = listOf(
@@ -79,6 +81,27 @@ fun HomeScreen() {
                         tint = Color.White
                     )
                 }
+
+                Spacer(modifier = Modifier.height(40.dp))
+
+                SearchBar()
+
+                Spacer(modifier = Modifier.height(40.dp))
+
+                HomeScreenCategories()
+
+                //displaying products
+                val products = listOf(
+                    Product(id = 1, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.espresso),
+                    Product(id = 2, name = "Americano", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.americano),
+                    Product(id = 3, name = "Cappuccino", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 1.5, imageRes = R.drawable.cappuccino),
+                    Product(id = 4, name = "affogato", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.affogato),
+                    Product(id = 5, name = "mocha", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 3.8, imageRes = R.drawable.mocha),
+                    Product(id = 6, name = "Latte", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 3.0, imageRes = R.drawable.latte),
+                    Product(id = 7, name = "Macchiato", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.macchiato),
+                    Product(id = 8, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.5, imageRes = R.drawable.espresso)
+                    )
+
             }
         }
     }

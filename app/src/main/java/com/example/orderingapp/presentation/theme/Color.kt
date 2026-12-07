@@ -15,3 +15,17 @@ val fadeStart = Color(0x00FAF6F2)
 val fadeMid = Color(0x88F5EFE8)
 val titleColor = Color(0xFF2C1E16)
 val subtitleColor = Color(0xFF6E584B)
+
+val CoffeeBrown = Color(0xFFC47B4D)
+val CreamBeige = Color(0xFFEBD4C6)
+
+val CharcoalGray = Color(0xFF313131)
+
+
+
+
+
+
+
+
+
