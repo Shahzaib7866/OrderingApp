@@ -23,7 +23,7 @@ fun HomeScreenCategories(){
     var selectedCategory by remember { mutableStateOf(categories.first()) }
 
     LazyRow(
-        modifier = Modifier.padding(horizontal = 12.dp),
+        modifier = Modifier.padding(horizontal = 6.dp),
         horizontalArrangement = Arrangement.spacedBy(8.dp)
     ) {
         items(categories){ category ->

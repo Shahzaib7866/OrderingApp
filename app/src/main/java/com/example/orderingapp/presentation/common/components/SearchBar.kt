@@ -8,8 +8,6 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
-import androidx.compose.material.icons.Icons
-import androidx.compose.material.icons.filled.Search
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
 import androidx.compose.material3.TextField
@@ -89,7 +87,7 @@ fun SearchBar(){
            Icon(
                 painter = painterResource(R.drawable.filter),
                 contentDescription = "Filter",
-               tint = Color.White
+                tint = Color.White
             )
         }
     }

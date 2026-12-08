@@ -102,6 +102,8 @@ fun HomeScreen() {
                     Product(id = 8, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.5, imageRes = R.drawable.espresso)
                     )
 
+                ProductsGrid(products = products)
+
             }
         }
     }
