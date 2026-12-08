@@ -1,6 +1,5 @@
-package com.example.orderingapp.presentation.home
+package com.example.orderingapp.presentation.screens.home
 
-import android.hardware.lights.Light
 import androidx.compose.foundation.Image
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Arrangement
@@ -13,7 +12,6 @@ import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
-import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.filled.Add
@@ -43,7 +41,6 @@ fun ProductCard(
     product: Product,
     modifier: Modifier = Modifier
 ) {
-
     Card(
         modifier = modifier.fillMaxWidth().padding(8.dp),
         shape = RoundedCornerShape(16.dp),
@@ -60,7 +57,7 @@ fun ProductCard(
                     .height(130.dp)
             ) {
                 Image(
-                    painter = painterResource(R.drawable.espresso),
+                    painter = painterResource(product.imageRes),
                     contentDescription = "Espresso pic",
                     contentScale = ContentScale.Crop,
                     modifier = Modifier
@@ -70,10 +67,18 @@ fun ProductCard(
 
                 Box(
                     modifier = Modifier.align(Alignment.TopEnd)
+                        .padding(8.dp)
+                        .background(
+                        color = Color.LightGray.copy(alpha = 0.8f),
+                        shape = RoundedCornerShape(8.dp)
+                    )
+                        .padding(horizontal = 4.dp, vertical = 3.dp)
                 ){
                     Icon(
                         painter = painterResource(R.drawable.ic_favorite),
-                        contentDescription = "Add to Favorite"
+                        contentDescription = "Add to Favorite",
+                        tint = CoffeeBrown,
+                        modifier = Modifier.size(25.dp)
                     )
                 }
 
@@ -83,7 +88,7 @@ fun ProductCard(
 
             Text(
                 text = product.name,
-                style = MaterialTheme.typography.titleMedium.copy(
+                style = typography.titleMedium.copy(
                     color = Color.Black,
                     fontWeight = FontWeight.SemiBold
                 )
@@ -93,7 +98,7 @@ fun ProductCard(
 
             Text(
                 text = product.description,
-                style = MaterialTheme.typography.bodySmall.copy(
+                style = typography.bodySmall.copy(
                     color = Color.Gray
                 ),
                 maxLines = 1,

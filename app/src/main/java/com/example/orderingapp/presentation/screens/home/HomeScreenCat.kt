@@ -1,4 +1,4 @@
-package com.example.orderingapp.presentation.home
+package com.example.orderingapp.presentation.screens.home
 
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.padding

@@ -1,4 +1,4 @@
-package com.example.orderingapp.presentation.home
+package com.example.orderingapp.presentation.screens.home
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -40,7 +40,7 @@ fun HomeScreen() {
             Box(
                 modifier = Modifier
                     .fillMaxWidth()
-                    .fillMaxHeight(0.8f / 3.2f)
+                    .fillMaxHeight(0.25f)
                     .background(
                         brush = Brush.linearGradient(
                             colors = listOf(
@@ -55,36 +55,42 @@ fun HomeScreen() {
             Column(
                 modifier = Modifier
                     .fillMaxSize()
-                    .padding(16.dp)
+                    .padding(top = 16.dp)
                     .padding(innerPadding)
             ) {
-                Text(
-                    text = "Location",
-                    color = Color.Gray,
-                    fontSize = 14.sp
-                )
 
-                Spacer(modifier = Modifier.height(4.dp))
+               Column(
+                   modifier = Modifier
+                       .padding(horizontal = 10.dp)
+               ) {
+                   Text(
+                       text = "Location",
+                       color = Color.Gray,
+                       fontSize = 14.sp
+                   )
 
-                Row(
-                    verticalAlignment = Alignment.CenterVertically
-                ) {
-                    Text(
-                        text = location,
-                        color = Color.White,
-                        fontWeight = FontWeight.SemiBold,
-                        fontSize = 16.sp
-                    )
-                    Icon(
-                        painter = painterResource(id = R.drawable.ic_arrow_drop_down),
-                        contentDescription = "Change location",
-                        tint = Color.White
-                    )
-                }
+                   Spacer(modifier = Modifier.height(4.dp))
 
-                Spacer(modifier = Modifier.height(40.dp))
+                   Row(
+                       verticalAlignment = Alignment.CenterVertically
+                   ) {
+                       Text(
+                           text = location,
+                           color = Color.White,
+                           fontWeight = FontWeight.SemiBold,
+                           fontSize = 16.sp
+                       )
+                       Icon(
+                           painter = painterResource(id = R.drawable.ic_arrow_drop_down),
+                           contentDescription = "Change location",
+                           tint = Color.White
+                       )
+                   }
 
-                SearchBar()
+                   Spacer(modifier = Modifier.height(40.dp))
+
+                   SearchBar()
+               }
 
                 Spacer(modifier = Modifier.height(40.dp))
 
@@ -95,8 +101,8 @@ fun HomeScreen() {
                     Product(id = 1, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.espresso),
                     Product(id = 2, name = "Americano", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.americano),
                     Product(id = 3, name = "Cappuccino", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 1.5, imageRes = R.drawable.cappuccino),
-                    Product(id = 4, name = "affogato", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.affogato),
-                    Product(id = 5, name = "mocha", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 3.8, imageRes = R.drawable.mocha),
+                    Product(id = 4, name = "Affogato", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.affogato),
+                    Product(id = 5, name = "Mocha", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 3.8, imageRes = R.drawable.mocha),
                     Product(id = 6, name = "Latte", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 3.0, imageRes = R.drawable.latte),
                     Product(id = 7, name = "Macchiato", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.macchiato),
                     Product(id = 8, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.5, imageRes = R.drawable.espresso)

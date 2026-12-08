@@ -1,4 +1,4 @@
-package com.example.orderingapp.presentation.home
+package com.example.orderingapp.presentation.screens.home
 
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable

@@ -1,28 +1,27 @@
-package com.example.orderingapp.presentation.home
+package com.example.orderingapp.presentation.screens.home
 
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.padding
-import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.items
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.Modifier
-import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import com.example.orderingapp.model.Product
 
 //@Preview
 @Composable
 fun ProductsGrid(
-    products: List<Product>
+    products: List<Product>,
 ) {
 
     LazyColumn(
-        modifier = Modifier.fillMaxSize().padding(8.dp)
+        modifier = Modifier.fillMaxSize().padding(start = 8.dp, end = 8.dp, top = 8.dp)
     ) {
+
         items(products.chunked(2)) { rowItems ->
 
             Row(
