@@ -1,4 +1,4 @@
-package com.example.orderingapp.model
+package com.example.orderingapp.domain.model
 
 data class Product(
     val id: Int,

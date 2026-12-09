@@ -1,11 +1,10 @@
 package com.example.orderingapp.presentation.screens.detailsscreen
 
-import android.telecom.Call
 import androidx.compose.material3.Scaffold
 import androidx.compose.runtime.Composable
 import androidx.compose.ui.tooling.preview.Preview
 import com.example.orderingapp.R
-import com.example.orderingapp.model.Product
+import com.example.orderingapp.domain.model.Product
 import com.example.orderingapp.presentation.common.components.DetailsScreenTopBar
 
 @Preview(showBackground = true)
@@ -24,8 +23,9 @@ fun DetailsScreen(){
         Product(id = 8, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.5, imageRes = R.drawable.espresso)
     )
 
-//    Scaffold(
-//        topBar = { DetailsScreenTopBar() }
-//    ) {}
+    Scaffold(
+        topBar = { DetailsScreenTopBar() },
+        bottomBar = {DSBottomBar()}
+    ) {}
 
 }
