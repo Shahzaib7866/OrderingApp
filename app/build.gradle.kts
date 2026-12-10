@@ -4,6 +4,8 @@ plugins {
     id("com.google.gms.google-services")
     id("com.google.devtools.ksp")
     id("com.google.dagger.hilt.android")
+
+    id("org.jetbrains.kotlin.plugin.serialization") version "2.2.0"
 }
 
 android {
@@ -56,10 +58,11 @@ dependencies {
     debugImplementation(libs.androidx.compose.ui.test.manifest)
     debugImplementation(libs.androidx.compose.ui.tooling)
 
+    //for extra icons
     implementation("androidx.compose.material:material-icons-core")
 
     // Firebase BOM (manages versions automatically - KTX is now built into main modules)
-    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    implementation(platform("com.google.firebase:firebase-bom:34.12.0"))
     implementation("com.google.firebase:firebase-firestore")
     implementation("com.google.firebase:firebase-auth")
 
@@ -73,4 +76,11 @@ dependencies {
 
     // Image Loading in Jetpack Compose
     implementation("io.coil-kt:coil-compose:2.7.0")
+
+    //for navigation
+    implementation("androidx.navigation:navigation-compose:2.10.2")
+
+    //serialization
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.9.0")
+
 }
