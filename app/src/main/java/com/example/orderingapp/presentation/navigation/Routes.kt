@@ -13,5 +13,5 @@ sealed class Routes {
     //jb humy aik screen se dosri screen pr just navigate huna ho tu singleton object ko use krty hain
     //or jb humy pechli screen ka data agli screen pr le jana ho tu data class bnaty hain
     @Serializable
-    data class DetailsScreen(val productId: String) : Routes()
+    data class DetailsScreen(val productId: Int) : Routes()
 }

@@ -23,14 +23,16 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
+import androidx.navigation.NavController
 import com.example.orderingapp.R
 import com.example.orderingapp.domain.model.Product
 import com.example.orderingapp.presentation.common.components.MyBottomNavBar
 import com.example.orderingapp.presentation.common.components.SearchBar
 
-@Preview(showBackground = true, showSystemUi = true)
 @Composable
-fun HomeScreen() {
+fun HomeScreen(
+    navController: NavController
+) {
     val location = "Islamabad, Pakistan"
 
     Scaffold(

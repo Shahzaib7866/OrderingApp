@@ -1,16 +1,19 @@
 package com.example.orderingapp.presentation.screens.detailsscreen
 
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.material3.Scaffold
+import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.tooling.preview.Preview
+import androidx.compose.ui.graphics.Color
+import androidx.navigation.NavController
 import com.example.orderingapp.R
 import com.example.orderingapp.domain.model.Product
 import com.example.orderingapp.presentation.common.components.DetailsScreenTopBar
 
-@Preview(showBackground = true)
 @Composable
 
-fun DetailsScreen(){
+fun DetailsScreen(
+    productId: Int, navController: NavController){
 
     val products = listOf(
         Product(id = 1, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.4, imageRes = R.drawable.espresso),
@@ -23,9 +26,26 @@ fun DetailsScreen(){
         Product(id = 8, name = "Espresso", description = "nfrjfnru ufeofjoeijf ifoejoej ufjoerijfo", price = 2.5, imageRes = R.drawable.espresso)
     )
 
+    val selectedProduct = products.find { it.id == productId }
+
+    if(selectedProduct == null){
+        Text("Product not found...!", color = Color.Red)
+        return
+    }
+
     Scaffold(
         topBar = { DetailsScreenTopBar() },
         bottomBar = {DSBottomBar()}
-    ) {}
+    ) {
+        innerPadding ->
 
+        LazyColumn {
+            item {
+                ProductDetailsContent(
+//                    selectedProduct,
+                    innerPadding
+                )
+            }
+        }
+    }
 }
